@@ -113,3 +113,12 @@ footer{
     text-align:center;
     padding:20px;
 }
+
+
+/* ESTILOS PARA MOBILE */
+
+@media (max-width: 768px){
+    .hero{
+        background-position: top;
+    }
+}
