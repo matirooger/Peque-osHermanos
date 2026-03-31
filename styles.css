@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Open Sans', sans-serif;
+    background:#f5f5f5;
+    color:#333;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('fondoCristo.jpeg') center/cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.hero h1{
+    font-family: 'Playfair Display', serif;
+    font-size:3rem;
+}
+
+/* NAV */
+nav{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: transparent;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:20px;
+    transition: all 0.3s ease;
+    z-index:1000;
+}
+
+/* estado cuando haces scroll */
+nav.scrolled{
+    background: rgba(255,255,255,0.95);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding:15px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+nav.scrolled a{
+    color: #333;
+}
+
+nav a:hover{
+    color:#b89b5e;
+}
+
+/* SECCIONES */
+section{
+    padding:80px 20px;
+    text-align:center;
+    max-width:1000px;
+    margin:auto;
+    opacity:0;
+    transform:translateY(40px);
+    transition:0.8s;
+}
+
+section.visible{
+    opacity:1;
+    transform:translateY(0);
+}
+
+h2{
+    font-family: 'Playfair Display', serif;
+    margin-bottom:20px;
+    color:#b89b5e;
+}
+
+.icon{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+/* CARDS */
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    width:250px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
